@@ -128,10 +128,7 @@ def adjust_total_value(row):
 player_value_rankings['adjusted_total_value'] = player_value_rankings.apply(adjust_total_value, axis=1)
 
 # Remove players with the specified IDfg values because they were kept
-batter_keepers_2024 = [
-    11579, 27465, 29766, 26323, 25878, 20437, 27790, 19755, 23697, 8524,
-    29695, 26668, 19556, 22275, 22514, 11737, 16939, 24729, 25764, 26288, 19608 #last one isn't a keeper but was an outlier I wanted to remove
-]
+batter_keepers_2024 = []
 
 player_value_rankings_filtered = player_value_rankings[~player_value_rankings['IDfg'].isin(batter_keepers_2024)]
 

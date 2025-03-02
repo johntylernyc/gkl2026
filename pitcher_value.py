@@ -145,7 +145,7 @@ def adjust_total_value(row):
 pitcher_value_rankings['adjusted_total_value'] = pitcher_data.apply(adjust_total_value, axis=1)
 
 # Remove players with the specified IDfg values because they were kept
-pitcher_keepers_2024 = [21846, 25436, 22267, 13774, 13449, 1675, 27498]
+pitcher_keepers_2024 = []
 
 pitcher_value_rankings_filtered = pitcher_value_rankings[~pitcher_value_rankings['IDfg'].isin(pitcher_keepers_2024)]
 
