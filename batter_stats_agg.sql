@@ -1,4 +1,4 @@
-CREATE OR REPLACE TABLE `gkl2025.draft_prep.batter_stats_agg` AS
+CREATE OR REPLACE TABLE `gkl2026-490914.draft_prep.batter_stats_agg` AS
 SELECT 
   IDfg,
   Name,
@@ -35,8 +35,8 @@ SELECT
   MAX(Age) AS LatestAge, 
   eligible_positions
 FROM 
-  `gkl2025.draft_prep.batter_stats`
+  `gkl2026-490914.draft_prep.batter_stats`
 WHERE 
-  Season BETWEEN 2022 AND 2024
+  Season BETWEEN 2023 AND 2025
 GROUP BY 
   IDfg, Name, eligible_positions;

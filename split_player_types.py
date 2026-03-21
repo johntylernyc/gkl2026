@@ -37,8 +37,8 @@ def split_players(input_file):
     pitchers_df = pitchers_df.sort_values('full_name')
 
     # Save to separate CSV files
-    batters_output = 'batters_with_ids_2025.csv'
-    pitchers_output = 'pitchers_with_ids_2025.csv'
+    batters_output = 'batters_with_ids_2026.csv'
+    pitchers_output = 'pitchers_with_ids_2026.csv'
     
     batters_df.to_csv(batters_output, index=False)
     pitchers_df.to_csv(pitchers_output, index=False)
@@ -52,7 +52,7 @@ def split_players(input_file):
     print(f"Players in both files: {both}")
 
 def main():
-    input_file = 'players_with_ids_2025.csv'
+    input_file = 'players_with_ids_2026.csv'
     try:
         split_players(input_file)
     except FileNotFoundError:

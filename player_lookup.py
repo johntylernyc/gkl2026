@@ -54,8 +54,8 @@ print(f"Total players processed: {len(df)}")
 print(f"Successfully looked up: {len(output_df)}")
 print(f"Failed lookups: {len(lookup_errors)}")
 
-output_df.to_csv('players_with_ids_2025.csv', index=False)
-print(f"Saved results to players_with_ids_2025.csv")
+output_df.to_csv('players_with_ids_2026.csv', index=False)
+print(f"Saved results to players_with_ids_2026.csv")
 
 # Check if there were any lookup errors and print the list
 if lookup_errors:

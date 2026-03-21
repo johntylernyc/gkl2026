@@ -26,15 +26,15 @@ def clean_column_name(column_name):
     return clean_name
 
 # Define the years of interest
-years = [2022, 2023, 2024]
+years = [2023, 2024, 2025]
 
 # Pull batting stats for each year with qual=50 and concatenate them
 all_batting_stats = pd.concat([batting_stats(year, qual=25) for year in years], ignore_index=True)
 
-all_batting_stats.to_csv('all_batting_stats_2022_2024.csv', index=False)
+all_batting_stats.to_csv('all_batting_stats_2023_2025.csv', index=False)
 
 # Load the player IDs from your CSV file
-players_df = pd.read_csv('batters_with_ids_2025.csv')
+players_df = pd.read_csv('batters_with_ids_2026.csv')
 
 # Filter the batting stats to include only the players in your list
 # This is done by matching the 'IDfg' column from the batting stats with the 'IDfg' column in your players DataFrame
@@ -44,11 +44,11 @@ filtered_batting_stats = all_batting_stats[all_batting_stats['IDfg'].isin(player
 final_batting_stats = pd.merge(filtered_batting_stats, players_df[['IDfg', 'eligible_positions']], on='IDfg', how='left')
 
 # Save the filtered stats to a new CSV file
-filtered_batting_stats.to_csv('filtered_batting_stats_2022_2024.csv', index=False)
+filtered_batting_stats.to_csv('filtered_batting_stats_2023_2025.csv', index=False)
 
 # Apply the cleaning function to each column name
 final_batting_stats.columns = [clean_column_name(col) for col in final_batting_stats.columns]
 final_batting_stats.columns = [col.replace('/', '_per_') for col in final_batting_stats.columns]
 
 # Use to_gbq to append the data to the batter_stats table in BigQuery
-final_batting_stats.to_gbq(batter_table_id, project_id=project_id, if_exists='append', credentials=credentials)
+final_batting_stats.to_gbq(batter_table_id, project_id=project_id, if_exists='replace', credentials=credentials)

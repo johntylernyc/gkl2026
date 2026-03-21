@@ -1,0 +1,1529 @@
+{
+  "fantasy_content": {
+    "xml:lang": "en-US",
+    "yahoo:uri": "/fantasy/v2/league/469.l.6252/teams",
+    "league": [
+      {
+        "league_key": "469.l.6252",
+        "league_id": "6252",
+        "name": "The Golden Knight Lounge",
+        "url": "https://baseball.fantasysports.yahoo.com/b1/6252",
+        "logo_url": "https://s.yimg.com/ep/cx/blendr/v2/image-y-png_1721248746144.png",
+        "draft_status": "predraft",
+        "num_teams": 18,
+        "edit_key": "2026-03-22",
+        "weekly_deadline": "",
+        "roster_type": "date",
+        "league_update_timestamp": null,
+        "scoring_type": "head",
+        "league_type": "private",
+        "renew": "458_6966",
+        "renewed": "",
+        "felo_tier": "gold",
+        "is_highscore": false,
+        "matchup_week": 1,
+        "iris_group_chat_id": "",
+        "allow_add_to_dl_extra_pos": 0,
+        "is_pro_league": "0",
+        "is_cash_league": "0",
+        "current_week": 1,
+        "start_week": "1",
+        "start_date": "2026-03-25",
+        "end_week": "26",
+        "end_date": "2026-09-27",
+        "current_date": "2026-03-25",
+        "is_plus_league": "0",
+        "game_code": "mlb",
+        "season": "2026"
+      },
+      {
+        "teams": {
+          "0": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.1"
+                },
+                {
+                  "team_id": "1"
+                },
+                {
+                  "name": "IWU Tang Clan"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/1"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/56388528201_21d2c2.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 7
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "1",
+                        "nickname": "Matthew",
+                        "guid": "MI37TG264GIFWVPZWEY4EVMKNY",
+                        "is_commissioner": "1",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "878",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "1": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.2"
+                },
+                {
+                  "team_id": "2"
+                },
+                {
+                  "name": "Big Daddy's Funk"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/2"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/cv/apiv2/default/mlb/mlb_5.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 14
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "2",
+                        "nickname": "RandallP",
+                        "guid": "V2CY2XDKR6Z6J7QJU7MZCGE7II",
+                        "image_url": "https://s.yimg.com/ag/images/4560/26614979909_5a59cf_64sq.jpg",
+                        "felo_score": "803",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "2": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.3"
+                },
+                {
+                  "team_id": "3"
+                },
+                {
+                  "name": "Boys of Summer"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/3"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/cv/apiv2/default/mlb/mlb_9.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 17
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "3",
+                        "nickname": "Ryan",
+                        "guid": "BQZHM7KA6UCCH3QSQ5JYHU4CJA",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "592",
+                        "felo_tier": "bronze"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "3": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.4"
+                },
+                {
+                  "team_id": "4"
+                },
+                {
+                  "name": "Comeback Season"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/4"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/ep/cx/blendr/v2/image-money-bags-png_1721242093890.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 16
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "4",
+                        "nickname": "Ben",
+                        "guid": "PIBTZSOYBF6W2KDXNRRRHU7JDY",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "556",
+                        "felo_tier": "bronze"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "4": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.5"
+                },
+                {
+                  "team_id": "5"
+                },
+                {
+                  "name": "Holy Toledo!"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/5"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/56489584853_7e0311.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 1
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "5",
+                        "nickname": "Jude",
+                        "guid": "6ERR2FM4L57VPZVJOSZRU63VSM",
+                        "image_url": "https://s.yimg.com/ag/images/4578/37622505844_d0c55b_64sq.jpg",
+                        "felo_score": "824",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "5": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.6"
+                },
+                {
+                  "team_id": "6"
+                },
+                {
+                  "name": "Kirby Puckett"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/6"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/25214227712_f7d13241e1.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 4
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "6",
+                        "nickname": "Scooter",
+                        "guid": "26F2AEQWAPWF3I4AUUQCKBJNB4",
+                        "image_url": "https://s.yimg.com/ag/images/4581/37456144843_a05b24_64sq.jpg",
+                        "felo_score": "858",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "6": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.7"
+                },
+                {
+                  "team_id": "7"
+                },
+                {
+                  "name": "Mary's Little Lambs"
+                },
+                {
+                  "is_owned_by_current_login": 1
+                },
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/7"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/56692060514_f3775a.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 9
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "7",
+                        "nickname": "John Tyler",
+                        "guid": "3LXP74PZ7JT6BGVTCEOIAX5BIE",
+                        "is_current_login": "1",
+                        "image_url": "https://s.yimg.com/ag/images/4559/37348514313_ea976f_64sq.jpg",
+                        "felo_score": "883",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "7": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.8"
+                },
+                {
+                  "team_id": "8"
+                },
+                {
+                  "name": "My Name is My Name"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/8"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/56441647435_817f4e.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 8
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "8",
+                        "nickname": "Jonathan",
+                        "guid": "CRIPYI74FTIOE2POG4KTNE2JQQ",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "804",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "8": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.9"
+                },
+                {
+                  "team_id": "9"
+                },
+                {
+                  "name": "PJ Shuffle"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/9"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/d83a43f122fb28cf9dba081d888821401c381a309ae544cd4127d2b3961bed33.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 12
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "9",
+                        "nickname": "Sean",
+                        "guid": "RYQTJQLRAA4NOQHOEFNOIFTMKM",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "718",
+                        "felo_tier": "gold"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "9": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.10"
+                },
+                {
+                  "team_id": "10"
+                },
+                {
+                  "name": "Spare Parts Too"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/10"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/ep/cx/blendr/v2/image-dumpster-fire-png_1721244276539.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 13
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "10",
+                        "nickname": "drwhoexpress",
+                        "guid": "UX7WOH5DJ77L22N2JKEQ62JLDM",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "604",
+                        "felo_tier": "silver"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "10": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.11"
+                },
+                {
+                  "team_id": "11"
+                },
+                {
+                  "name": "Tybee Island Tides"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/11"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/3466382ab93e612103a66429356eb18725e0fa6de18830ea73817dc860ca2785.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 11
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "11",
+                        "nickname": "Paul",
+                        "guid": "HNMLWBGSPP3LQZADZ67LG5AYMQ",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "644",
+                        "felo_tier": "silver"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "11": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.12"
+                },
+                {
+                  "team_id": "12"
+                },
+                {
+                  "name": "Steel City Sluggers"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/12"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/cv/apiv2/default/mlb/mlb_4_w.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 3
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "12",
+                        "nickname": "Kevin",
+                        "guid": "PIAW3YQEXQ3BN5WRSUFHCSJUX4",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "920",
+                        "felo_tier": "diamond"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "12": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.13"
+                },
+                {
+                  "team_id": "13"
+                },
+                {
+                  "name": "Sho(hei) Me The Money"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/13"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/7c57c7bbaedf449131f5df01fefec94b50c51c191b50f8ed668357b868f0e0ba.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 5
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "13",
+                        "nickname": "Goose",
+                        "guid": "UPF5NVUFV7U52XVKTQGAXW4GRI",
+                        "image_url": "https://s.yimg.com/ag/images/4686/38768751116_aa5566_64sq.jpg",
+                        "felo_score": "811",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "13": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.14"
+                },
+                {
+                  "team_id": "14"
+                },
+                {
+                  "name": "Tenacious D"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/14"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/cv/apiv2/default/mlb/mlb_5_m.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 10
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "14",
+                        "nickname": "Matt Lieber",
+                        "guid": "QA5HTTX6TWH5RYLKTZSV6DXVL4",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "703",
+                        "felo_tier": "gold"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "14": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.15"
+                },
+                {
+                  "team_id": "15"
+                },
+                {
+                  "name": "The Revs."
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/15"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/a4d9ce648f3a7bda897082f425b16263734d04a69d292007db9d48df40e2f71f.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 6
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "15",
+                        "nickname": "Aaron",
+                        "guid": "AZRF26I2DOK4VDOQGY72M573M4",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "589",
+                        "felo_tier": "bronze"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "15": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.16"
+                },
+                {
+                  "team_id": "16"
+                },
+                {
+                  "name": "The ShapeShifters"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/16"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://secure.gravatar.com/avatar/2f8327458b85bdcff8a87537c797acb5?d=https%3A%2F%2Fs.yimg.com%2Fdh%2Fap%2Ffantasy%2Fimg%2Fprofile_96.png&s=96&r=r"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 2
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "16",
+                        "nickname": "Albree",
+                        "guid": "YKHWQ6JLMW5AB2HDZL2I6XV4YQ",
+                        "image_url": "https://s.yimg.com/ag/images/4559/38734123816_c4b56c_64sq.jpg",
+                        "felo_score": "890",
+                        "felo_tier": "platinum"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "16": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.17"
+                },
+                {
+                  "team_id": "17"
+                },
+                {
+                  "name": "What Can Braun Do 4U"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/17"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://s.yimg.com/cv/apiv2/default/mlb/mlb_9.png"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 15
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "17",
+                        "nickname": "Matthew",
+                        "guid": "X3DWF5L53555J4FJCBPJBAQG6Y",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "704",
+                        "felo_tier": "gold"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "17": {
+            "team": [
+              [
+                {
+                  "team_key": "469.l.6252.t.18"
+                },
+                {
+                  "team_id": "18"
+                },
+                {
+                  "name": "Yellow&Black Attack"
+                },
+                [],
+                {
+                  "url": "https://baseball.fantasysports.yahoo.com/b1/6252/18"
+                },
+                {
+                  "team_logos": [
+                    {
+                      "team_logo": {
+                        "size": "large",
+                        "url": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s192sq/fantasy-logos/df3f1616d59db4f4f4d07e7e68346715d6b3050afd3af155d50e46cabd98a6fd.jpg"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "previous_season_team_rank": 18
+                },
+                [],
+                {
+                  "waiver_priority": null
+                },
+                {
+                  "faab_balance": "100"
+                },
+                {
+                  "number_of_moves": 0
+                },
+                {
+                  "number_of_trades": 0
+                },
+                {
+                  "roster_adds": {
+                    "coverage_type": "week",
+                    "coverage_value": 1,
+                    "value": "0"
+                  }
+                },
+                [],
+                {
+                  "league_scoring_type": "head"
+                },
+                [],
+                [],
+                {
+                  "has_draft_grade": 0
+                },
+                {
+                  "auction_budget_total": "260"
+                },
+                [],
+                [],
+                [],
+                [],
+                {
+                  "managers": [
+                    {
+                      "manager": {
+                        "manager_id": "18",
+                        "nickname": "Steve",
+                        "guid": "U5KZ3EDM4AYGMUGLVIVV5CB6MI",
+                        "image_url": "https://s.yimg.com/ag/images/default_user_profile_pic_64sq.jpg",
+                        "felo_score": "432",
+                        "felo_tier": "bronze"
+                      }
+                    }
+                  ]
+                }
+              ]
+            ]
+          },
+          "count": 18
+        }
+      }
+    ],
+    "time": "73.527097702026ms",
+    "copyright": "Certain Data by Sportradar, Stats Perform and Rotowire",
+    "refresh_rate": "30"
+  }
+}

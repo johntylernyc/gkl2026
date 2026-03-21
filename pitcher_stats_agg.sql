@@ -1,4 +1,4 @@
-CREATE OR REPLACE TABLE `gkl2025.draft_prep.pitcher_stats_agg` AS
+CREATE OR REPLACE TABLE `gkl2026-490914.draft_prep.pitcher_stats_agg` AS
 
 WITH AvgQs AS (
   SELECT 
@@ -9,9 +9,9 @@ WITH AvgQs AS (
                    ELSE 0 
                  END, 0)) AS avg_qs
   FROM 
-    `gkl2025.draft_prep.pitcher_stats`
+    `gkl2026-490914.draft_prep.pitcher_stats`
   WHERE 
-    Season BETWEEN 2022 AND 2024
+    Season BETWEEN 2023 AND 2025
   GROUP BY 
     IDfg
 )
@@ -53,10 +53,10 @@ SELECT
   eligible_positions
   
 FROM 
-  `gkl2025.draft_prep.pitcher_stats` ps
+  `gkl2026-490914.draft_prep.pitcher_stats` ps
 JOIN 
   AvgQs aqs ON ps.IDfg = aqs.IDfg
 WHERE 
-  Season BETWEEN 2022 AND 2024
+  Season BETWEEN 2023 AND 2025
 GROUP BY 
   ps.IDfg, Name, eligible_positions;

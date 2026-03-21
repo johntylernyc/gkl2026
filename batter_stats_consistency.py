@@ -9,12 +9,12 @@ credentials = service_account.Credentials.from_service_account_file(json_key_pat
 client = bigquery.Client(credentials=credentials, project=credentials.project_id)
 
 # Construct a BigQuery SQL query
-query = """
+query = f"""
 SELECT IDfg, Name, avg_ab, avg_r, avg_h, avg_3b, avg_hr, avg_rbi, avg_sb, avg_avg, hits_above_avg, avg_obp, obp_above_avg, avg_slg, slg_above_avg
     , total_hits, total_at_bats, total_walks, total_hbp, total_sf, total_pa, total_2b, total_3b, total_hr
     , stddev_AB, stddev_R, stddev_H, stddev_3B, stddev_HR, stddev_RBI, stddev_SB, stddev_AVG
     , stddev_OBP, stddev_SLG, SeasonsPlayed, LatestAge, eligible_positions
-FROM `gkl2025.draft_prep.batter_adjusted_stats`
+FROM `{project_id}.{dataset_name}.batter_adjusted_stats`
 """
 
 # Run the query and save the results to a pandas DataFrame
@@ -82,4 +82,4 @@ df.loc[df['overall_consistency_cat'].isna(), 'overall_consistency_cat'] = np.sel
 
 # Write the consistency table to BigQuery
 batter_stats_consistency = f"{project_id}.{dataset_name}.batter_player_consistency"
-df.to_gbq(batter_stats_consistency, project_id=project_id, if_exists='append', credentials=credentials)
+df.to_gbq(batter_stats_consistency, project_id=project_id, if_exists='replace', credentials=credentials)

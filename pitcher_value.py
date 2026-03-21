@@ -145,9 +145,26 @@ def adjust_total_value(row):
 pitcher_value_rankings['adjusted_total_value'] = pitcher_data.apply(adjust_total_value, axis=1)
 
 # Remove players with the specified IDfg values because they were kept
-pitcher_keepers_2024 = []
+pitcher_keepers_2026 = [
+    10954,   # Jacob deGrom
+    15454,   # Nick Pivetta
+    15816,   # Devin Williams
+    23301,   # Janson Junk
+    25880,   # Hunter Brown
+    1013037, # Cade Horton
+    25436,   # George Kirby
+    33703,   # Nolan McLean
+    22267,   # Tarik Skubal
+    267,     # Jacob Misiorowski
+    27463,   # Garrett Crochet
+    33677,   # Paul Skenes
+    19959,   # Jesus Luzardo
+    1001977, # Bubba Chandler
+    20778,   # Cristopher Sanchez
+    19755,   # Shohei Ohtani (SP)
+]
 
-pitcher_value_rankings_filtered = pitcher_value_rankings[~pitcher_value_rankings['IDfg'].isin(pitcher_keepers_2024)]
+pitcher_value_rankings_filtered = pitcher_value_rankings[~pitcher_value_rankings['IDfg'].isin(pitcher_keepers_2026)]
 
 # Calculate draft value
 pitcher_value_rankings_filtered['player_draft_value'] = pitcher_value_rankings_filtered['adjusted_total_value'] * 1.66

@@ -128,9 +128,29 @@ def adjust_total_value(row):
 player_value_rankings['adjusted_total_value'] = player_value_rankings.apply(adjust_total_value, axis=1)
 
 # Remove players with the specified IDfg values because they were kept
-batter_keepers_2024 = []
+batter_keepers_2026 = [
+    31347,   # Zach Neto
+    21479,   # Nico Hoerner
+    24617,   # Jarren Duran
+    27467,   # Tyler Soderstrom
+    35110,   # Nick Kurtz
+    25878,   # Corbin Carroll
+    19755,   # Shohei Ohtani (UTIL)
+    26668,   # Elly De La Cruz
+    29715,   # Hunter Goodman
+    22799,   # Geraldo Perdomo
+    31781,   # Jackson Holliday
+    1163,    # Daylen Lile
+    28806,   # Jackson Chourio
+    16478,   # Kyle Schwarber
+    25764,   # Bobby Witt Jr.
+    13613,   # Ketel Marte
+    31812,   # Roman Anthony
+    # Prospects with no numeric FanGraphs ID (won't appear in 3-yr stats):
+    # Konnor Griffin (sa3065496), Sebastian Walcott (sa3021069), JJ Wetherholt (sa3025154)
+]
 
-player_value_rankings_filtered = player_value_rankings[~player_value_rankings['IDfg'].isin(batter_keepers_2024)]
+player_value_rankings_filtered = player_value_rankings[~player_value_rankings['IDfg'].isin(batter_keepers_2026)]
 
 # Calculate draft value
 player_value_rankings_filtered['player_draft_value'] = player_value_rankings_filtered['adjusted_total_value'] * 3.64
